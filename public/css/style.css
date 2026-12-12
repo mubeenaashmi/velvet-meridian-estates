@@ -1,0 +1,209 @@
+:root {
+    --navy-blue: #0f2942;
+    --navy-dark: #091b2c;
+    --beige-light: #f5efe6;
+    --beige-accent: #d6c3a5;
+    --beige-dark: #9e825e;
+    --white: #ffffff;
+    --text-dark: #222831;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text-dark);
+    background-color: var(--white);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+.text-navy {
+    color: var(--navy-blue);
+}
+
+.text-beige {
+    color: var(--beige-accent);
+}
+
+.text-beige-light {
+    color: var(--beige-light);
+}
+
+.text-beige-dark {
+    color: var(--beige-dark);
+}
+
+.bg-beige-light {
+    background-color: var(--beige-light);
+}
+
+.section-title {
+    color: var(--navy-blue);
+}
+
+.custom-btn-beige {
+    background-color: var(--beige-accent);
+    color: var(--navy-dark);
+    border: none;
+    transition:
+        background-color 0.3s ease,
+        transform 0.2s ease;
+}
+
+.custom-btn-beige:hover {
+    background-color: var(--beige-light);
+    color: var(--navy-dark);
+    transform: translateY(-2px);
+}
+
+.custom-btn-navy {
+    background-color: var(--navy-blue);
+    color: var(--white);
+    border: none;
+    transition: background-color 0.3s ease;
+}
+
+.custom-btn-navy:hover {
+    background-color: var(--navy-dark);
+    color: var(--white);
+}
+
+.custom-btn-outline-navy {
+    border: 1px solid var(--navy-blue);
+    color: var(--navy-blue);
+    background-color: transparent;
+    transition: all 0.3s ease;
+}
+
+.custom-btn-outline-navy:hover {
+    background-color: var(--navy-blue);
+    color: var(--white);
+}
+
+.custom-navbar {
+    background-color: var(--navy-blue);
+    padding-top: 0.9rem;
+    padding-bottom: 0.9rem;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+}
+
+.custom-navbar .navbar-brand {
+    font-size: 1.35rem;
+    letter-spacing: 0.5px;
+    color: var(--white);
+}
+
+.custom-navbar .nav-link {
+    color: var(--beige-light);
+    font-weight: 500;
+    margin-left: 1rem;
+    transition: color 0.3s ease;
+}
+
+.custom-navbar .nav-link:hover,
+.custom-navbar .nav-link.active {
+    color: var(--beige-accent);
+}
+
+.page-header {
+    background: linear-gradient(135deg, var(--navy-dark), var(--navy-blue));
+    padding: 3.5rem 0;
+}
+
+.hero-section {
+    min-height: 80vh;
+    background-image:
+        linear-gradient(rgba(9, 27, 44, 0.72), rgba(9, 27, 44, 0.72)),
+        url("../images/hero-dubai.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 4rem 0;
+}
+
+.hero-subtitle {
+    color: var(--beige-accent);
+    letter-spacing: 2px;
+    font-size: 0.9rem;
+}
+
+.filter-box {
+    background-color: var(--beige-light);
+    border: 1px solid var(--beige-accent);
+}
+
+.property-card {
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+    border-radius: 0.75rem;
+    overflow: hidden;
+}
+
+.property-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(15, 41, 66, 0.12) !important;
+}
+
+.property-img {
+    height: 220px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.custom-badge {
+    background-color: var(--beige-light);
+    color: var(--navy-blue);
+    border: 1px solid var(--beige-accent);
+    font-weight: 600;
+    padding: 0.4em 0.75em;
+}
+
+.property-price {
+    color: var(--navy-blue);
+    font-size: 1.1rem;
+}
+
+.about-img {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+}
+
+.contact-card {
+    background-color: var(--beige-light);
+    border: 1px solid var(--beige-accent);
+}
+
+.custom-footer {
+    background-color: var(--navy-dark);
+}
+
+.social-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background-color: var(--navy-blue);
+    color: var(--beige-light);
+    font-size: 1.1rem;
+    text-decoration: none;
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease;
+}
+
+.social-icon:hover {
+    background-color: var(--beige-accent);
+    color: var(--navy-dark);
+}
